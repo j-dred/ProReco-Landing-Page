@@ -3,7 +3,7 @@ body {
   text-align: center;
   background: #FFFFFF;
   color: #333;
-  height: 100%;
+  height: 100vh;
   margin: 0;
   display: flex;
   flex-direction: column;
